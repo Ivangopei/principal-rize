@@ -1,0 +1,44 @@
+Principal Financial Group - Participant Contact Center Staffing
+Final recommendation from the decision agent (Ivan Gopei, Rize Prescriptive AI final project)
+
+EXECUTIVE SUMMARY: Current outlook (Dec 2026)
+======================================================================
+Situation: After Q3 2026 Principal is watching costs (retirement margins down, EPS missed estimates) while participant counts keep growing about 4% a year.
+
+RECOMMENDED ACTION
+  Run staffing plan P119: about 46 specialists on the phones on average (1.28x the forecast workload), 35% of them licensed.
+
+EXPECTED OUTCOMES
+  - Labor cost: $111,370 per week (about $5.79M a year at this rate), budget $115,000
+  - 84.5% of calls answered within 30 seconds (target 80%)
+  - 2.5% of callers hang up before reaching someone (cap 3.0%)
+  - 598 overtime hours (cap 800)
+
+WHY THIS PLAN
+  - Decision rule: Balanced, because nothing unusual this week, so cost and service get about equal weight.
+  - Of 26 efficient plans, only 2 meet all 5 business limits. This one scored highest.
+  - Limits that ruled plans out: service level (12), overtime hours (9), hang up rate (2), weekly cost (1)
+  - Stronger than the other options on: fast answers, few hang ups, steady service across the day
+
+ALTERNATIVES CONSIDERED
+  - Runner up P120: $110,291/wk, 83.8% answered in 30s. Scored 0.07 lower under this rule.
+  - Cheapest efficient plan P019: $80,738/wk, 61.6%. Rejected: Service level 61.6% (limit 80.0%); Hang up rate 12.8% (limit 3.0%); Licensed share 20% (limit 30%)
+  - Highest service plan P106: $137,388/wk, 94.7%. Rejected: Overtime hours 1,348 (limit 800); Weekly cost $137,388 (limit $115,000)
+
+TRADEOFFS
+  - vs the runner up: +$1,079/wk for +0.6 points of service
+  - vs the cheapest efficient plan: +$30,632/wk (+$1.59M/yr) buys +22.9 points of service
+
+RISKS / WHAT TO WATCH
+  - Overtime room: 202 hours left under the cap. A surge or a bad sick week eats this first.
+  - Service margin: +4.4 points vs the target, 137 of 280 15 min blocks still fall under 80%.
+  - Demand is modeled, not Principal's real call logs. Re-run with real forecasts before committing.
+
+How the agent responds to other conditions:
+  - Normal operations: P080, $110,057/wk, 86.9% in 30s, Balanced
+  - Budget cut: P120, $104,443/wk, 83.4% in 30s, Cost priority
+  - Market volatility surge: P120, $133,570/wk, 85.2% in 30s, Resilience
+  - Staffing shortage: P067, $106,294/wk, 79.5% in 30s, Resilience (needs approval)
+  - Sponsor SLA tightening: P006, $116,819/wk, 91.4% in 30s, Service priority
+
+Sources: Principal Q3 2026 earnings release (Oct 26, 2026); Talkdesk / SQM abandonment benchmarks; FINRA registration rules; BLS wage data; Anonymous Bank call center data (Technion). See README.
