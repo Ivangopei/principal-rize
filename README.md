@@ -48,8 +48,8 @@ More agents cost more. Too few agents and callers wait or hang up, and queues ge
 ## Running it
 
 ```bash
-git clone <this-repo-url>
-cd <repo-folder>
+git clone https://github.com/Ivangopei/principal-rize
+cd principal-rize
 pip install -r requirements.txt
 python data/generate_data.py            # optional, rebuilds the csvs (same seed = same output)
 jupyter notebook optimization_engine.ipynb   # then Kernel > Restart & Run All
