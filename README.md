@@ -38,13 +38,13 @@ More agents cost more. Too few agents and callers wait or hang up, and queues ge
 
 - **26 of 120 plans (22%) are Pareto optimal.** The other 94 can be beaten on both cost and service at once. The median dominated plan leaves about **$7.7K/week (~$400K/year)** on the table.
 - **Skill mix is the main source of waste.** Dominated plans mostly have a licensed/unlicensed split that does not match the call mix. Fixing the mix improves service at no extra cost.
-- **The 80/30 target costs about $103K/week** at its cheapest (plan P086). That is ~$1.3M/year more than the leanest efficient plan (61% service) and ~$1.4M/year less than the max-service plan (94.5%).
+- **The 80/30 target costs about $103K/week** at its cheapest (plan P086). Note the equity pick P067 is cheaper but lands at 79.49%, just under the target, so P086 is the cheapest plan that actually meets it. That is ~$1.3M/year more than the leanest efficient plan (61% service) and ~$1.4M/year less than the max-service plan (94.5%).
 - **Overtime is the cliff.** Past 4,000 paid hours, every hour costs 1.5×, and headcount cannot be added in the short term.
 
 | Strategy | Plan | Staffing factor | Licensed | Weekly cost | Service level | Abandon |
 |---|---|---|---|---|---|---|
 | Balanced (max total score) | P006 | 1.38 | 35% | $116,819 | 91.4% | 1.6% |
-| Equity (min gap) | P067 | 1.25 | 35% | $101,138 | 79.5% | 3.2% |
+| Equity (min gap) | P067 | 1.25 | 35% | $101,138 | 79.5% (just under target) | 3.2% |
 | Cost priority | P019 | 1.00 | 20% | $77,689 | 61.2% | 12.9% |
 | Service priority | P106 | 1.50 | 40% | $130,662 | 94.5% | 1.0% |
 | Custom (30% cost / 70% service) | P068 | 1.45 | 35% | $124,250 | 94.1% | 1.1% |
